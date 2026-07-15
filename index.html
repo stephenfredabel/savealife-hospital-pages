@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaveALife Pages — Preview Index</title>
+<style>
+  :root{--blue:#0a7abf;--blue-dark:#075d96;--ink:#0d1f2d;--muted:#67766f;--line:#dceaf5;--tint:#f0f8ff;}
+  *{box-sizing:border-box;} body{margin:0;font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;}
+  .wrap{max-width:1000px;margin:0 auto;padding:40px 24px 80px;}
+  .top{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:8px;}
+  .top img{height:44px;} h1{font-size:1.5rem;margin:0;letter-spacing:-.02em;}
+  .note{background:var(--tint);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:16px 20px;margin:24px 0;font-size:.92rem;color:#33404b;}
+  h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin:30px 0 12px;}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+  a.tile{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.92rem;background:#fff;transition:.12s;}
+  a.tile:hover{border-color:var(--blue);background:var(--tint);transform:translateY(-2px);}
+  a.tile.hub{background:var(--blue);color:#fff;border-color:var(--blue);}
+  ul{font-size:.92rem;color:#33404b;} code{background:#eef4fa;padding:1px 6px;border-radius:5px;font-size:.85em;}
+  @media(max-width:640px){.grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><img src="assets/logo2.png" alt="SaveALife"><h1>SaveALife Pages — Preview Index</h1></div>
+  <p style="color:var(--muted);margin-top:8px;">20 SEO-optimized pages (14 services + hub + 5 branches), built to match savealifehospital.com. Click any page to preview.</p>
+
+  <div class="note"><strong>Before publishing — 3 quick confirmations for your team:</strong>
+    <ul style="margin:8px 0 0;">
+      <li><strong>Onne branch</strong> — add the exact street address + phone (currently "Onne, Eleme, Rivers State").</li>
+      <li><strong>Onitsha</strong> — swap in a real Onitsha branch photo (currently uses the HQ photo as a placeholder).</li>
+      <li><strong>Medical review</strong> — have a SaveALife doctor read each page before go-live (standard for a hospital).</li>
+    </ul>
+  </div>
+
+  <h2>Services</h2>
+  <div class="grid">
+    <a class="tile hub" href="services/index.html">★ Services Hub</a>
+    <a class="tile" href="services/interventional-cardiology.html">Interventional Cardiology</a>
+    <a class="tile" href="services/kidney-transplant.html">Kidney Transplant</a>
+    <a class="tile" href="services/dialysis.html">Dialysis</a>
+    <a class="tile" href="services/robotic-knee-replacement.html">Robotic Knee Replacement</a>
+    <a class="tile" href="services/hip-replacement.html">Hip Replacement</a>
+    <a class="tile" href="services/spine-surgery.html">Spine Surgery</a>
+    <a class="tile" href="services/ivf-fertility.html">IVF &amp; Fertility</a>
+    <a class="tile" href="services/laser-surgery.html">Laser Surgery</a>
+    <a class="tile" href="services/obstetrics-gynaecology.html">Obstetrics &amp; Gynaecology</a>
+    <a class="tile" href="services/paediatrics-neonatal.html">Paediatrics &amp; Neonatal</a>
+    <a class="tile" href="services/laparoscopic-surgery.html">Laparoscopic Surgery</a>
+    <a class="tile" href="services/emergency-trauma.html">Emergency &amp; Trauma</a>
+    <a class="tile" href="services/health-checks.html">Health Checks</a>
+    <a class="tile" href="services/telemedicine.html">Telemedicine</a>
+  </div>
+
+  <h2>Locations</h2>
+  <div class="grid">
+    <a class="tile" href="locations/port-harcourt.html">Port Harcourt (HQ)</a>
+    <a class="tile" href="locations/onne.html">Onne</a>
+    <a class="tile" href="locations/owerri.html">Owerri</a>
+    <a class="tile" href="locations/aba.html">Aba</a>
+    <a class="tile" href="locations/onitsha.html">Onitsha</a>
+  </div>
+
+  <h2>For your developer</h2>
+  <ul>
+    <li>Each page is standalone HTML. The shared <strong>header, footer &amp; reviews</strong> are injected by <code>assets/site.js</code> (edit once, updates every page).</li>
+    <li>Real patient reviews live in <code>assets/reviews-data.js</code> — add/edit there and all pages update.</li>
+    <li>All styling is in <code>assets/styles.css</code> (palette &amp; fonts taken from the live site).</li>
+    <li>To integrate: drop each page's <em>content</em> into the Angular app as <code>/services/&lt;slug&gt;</code> and <code>/locations/&lt;slug&gt;</code>, keeping the SEO tags in each <code>&lt;head&gt;</code>. Canonicals already point to the live domain.</li>
+    <li>Booking CTAs point to <code>/Appt</code>; standardise to <code>/appointment</code> when that route is fixed.</li>
+  </ul>
+</div>
+</body>
+</html>
