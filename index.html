@@ -12,10 +12,13 @@
   .top img{height:44px;} h1{font-size:1.5rem;margin:0;letter-spacing:-.02em;}
   .note{background:var(--tint);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:16px 20px;margin:24px 0;font-size:.92rem;color:#33404b;}
   h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin:30px 0 12px;}
+  .sub{font-size:.8rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin:18px 0 8px;}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
   a.tile{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.92rem;background:#fff;transition:.12s;}
   a.tile:hover{border-color:var(--blue);background:var(--tint);transform:translateY(-2px);}
   a.tile.hub{background:var(--blue);color:#fff;border-color:var(--blue);}
+  a.tile.flag{border-color:#f5c86b;background:#fffaf0;}
+  a.tile small{display:block;font-weight:500;color:var(--muted);font-size:.75rem;margin-top:2px;}
   ul{font-size:.92rem;color:#33404b;} code{background:#eef4fa;padding:1px 6px;border-radius:5px;font-size:.85em;}
   @media(max-width:640px){.grid{grid-template-columns:1fr;}}
 </style>
@@ -23,50 +26,69 @@
 <body>
 <div class="wrap">
   <div class="top"><img src="assets/logo2.png" alt="SaveALife"><h1>SaveALife Pages — Preview Index</h1></div>
-  <p style="color:var(--muted);margin-top:8px;">20 SEO-optimized pages (14 services + hub + 5 branches), built to match savealifehospital.com. Click any page to preview.</p>
+  <p style="color:var(--muted);margin-top:8px;">27 SEO-optimized pages built to match savealifehospital.com — 16 clinic specialties + 5 flagship deep-dives, an FAQ page and 4 branch pages. Every clinic lists its sub-services (from the doctor's list) in patient-friendly language. Click any page to preview.</p>
 
-  <div class="note"><strong>Before publishing — 3 quick confirmations for your team:</strong>
+  <div class="note"><strong>To confirm before publishing:</strong>
     <ul style="margin:8px 0 0;">
-      <li><strong>Onne branch</strong> — add the exact street address + phone (currently "Onne, Eleme, Rivers State").</li>
-      <li><strong>Onitsha</strong> — swap in a real Onitsha branch photo (currently uses the HQ photo as a placeholder).</li>
-      <li><strong>Medical review</strong> — have a SaveALife doctor read each page before go-live (standard for a hospital).</li>
+      <li><strong>Onitsha branch?</strong> — Your FAQ lists 4 branches (Port Harcourt, Owerri, <strong>Onne</strong>, Aba) with no Onitsha. I've set the site to those 4. The old Onitsha page is kept but unlinked — tell me to keep or delete it.</li>
+      <li><strong>Branch phone lines</strong> — all branches currently show the main line (+234 810 000 0851). Send any branch-specific direct numbers.</li>
+      <li><strong>Contact numbers</strong> — now set to +234 810 000 0851 and +234 704 400 0138 (from your FAQ). Confirm these are the two to display.</li>
+      <li><strong>Google reviews</strong> — cards now link to Google. To point each to its exact comment, I need the review "Share" links (or free the browser so I can fetch them).</li>
+      <li><strong>Medical review</strong> — have a SaveALife doctor read each page before go-live.</li>
     </ul>
   </div>
 
-  <h2>Services</h2>
+  <h2>Services — the hub</h2>
   <div class="grid">
-    <a class="tile hub" href="services/index.html">★ Services Hub</a>
-    <a class="tile" href="services/interventional-cardiology.html">Interventional Cardiology</a>
-    <a class="tile" href="services/kidney-transplant.html">Kidney Transplant</a>
-    <a class="tile" href="services/dialysis.html">Dialysis</a>
-    <a class="tile" href="services/robotic-knee-replacement.html">Robotic Knee Replacement</a>
-    <a class="tile" href="services/hip-replacement.html">Hip Replacement</a>
-    <a class="tile" href="services/spine-surgery.html">Spine Surgery</a>
-    <a class="tile" href="services/ivf-fertility.html">IVF &amp; Fertility</a>
-    <a class="tile" href="services/laser-surgery.html">Laser Surgery</a>
-    <a class="tile" href="services/obstetrics-gynaecology.html">Obstetrics &amp; Gynaecology</a>
-    <a class="tile" href="services/paediatrics-neonatal.html">Paediatrics &amp; Neonatal</a>
-    <a class="tile" href="services/laparoscopic-surgery.html">Laparoscopic Surgery</a>
-    <a class="tile" href="services/emergency-trauma.html">Emergency &amp; Trauma</a>
-    <a class="tile" href="services/health-checks.html">Health Checks</a>
+    <a class="tile hub" href="services/index.html">★ Services Hub (all 16)</a>
+    <a class="tile" href="faq/index.html">FAQ page (18 Q&amp;As)</a>
+  </div>
+
+  <div class="sub">16 clinic specialties (pillar pages)</div>
+  <div class="grid">
+    <a class="tile" href="services/kidney-care.html">Kidney Care</a>
+    <a class="tile" href="services/heart-care.html">Heart &amp; Chest Care</a>
+    <a class="tile" href="services/orthopaedics-robotics.html">Bone, Joint &amp; Robotic Surgery</a>
+    <a class="tile" href="services/fertility.html">Fertility &amp; IVF</a>
+    <a class="tile" href="services/womens-health.html">Women's Health</a>
+    <a class="tile" href="services/urology.html">Urology &amp; Men's Health</a>
+    <a class="tile" href="services/childrens-health.html">Children's Health</a>
+    <a class="tile" href="services/brain-nerve-care.html">Brain &amp; Nerve Care</a>
+    <a class="tile" href="services/lung-care.html">Lung &amp; Breathing Care</a>
+    <a class="tile" href="services/blood-care.html">Blood Care</a>
+    <a class="tile" href="services/hormone-diabetes-care.html">Hormone &amp; Diabetes Care</a>
+    <a class="tile" href="services/physiotherapy.html">Physiotherapy &amp; Bone Care</a>
+    <a class="tile" href="services/scans-imaging.html">Scans &amp; Imaging</a>
+    <a class="tile" href="services/general-surgery.html">General &amp; Keyhole Surgery</a>
+    <a class="tile" href="services/emergency-trauma.html">24/7 Emergency &amp; Trauma</a>
     <a class="tile" href="services/telemedicine.html">Telemedicine</a>
   </div>
 
-  <h2>Locations</h2>
+  <div class="sub">5 flagship deep-dive pages (your top search terms)</div>
+  <div class="grid">
+    <a class="tile flag" href="services/kidney-transplant.html">Kidney Transplant<small>under Kidney Care</small></a>
+    <a class="tile flag" href="services/dialysis.html">Dialysis<small>under Kidney Care</small></a>
+    <a class="tile flag" href="services/robotic-knee-replacement.html">Robotic Knee Replacement<small>under Orthopaedics</small></a>
+    <a class="tile flag" href="services/spine-surgery.html">Spine Surgery<small>under Orthopaedics</small></a>
+    <a class="tile flag" href="services/ivf.html">IVF<small>under Fertility</small></a>
+  </div>
+
+  <h2>Locations (4 branches)</h2>
   <div class="grid">
     <a class="tile" href="locations/port-harcourt.html">Port Harcourt (HQ)</a>
-    <a class="tile" href="locations/onne.html">Onne</a>
     <a class="tile" href="locations/owerri.html">Owerri</a>
+    <a class="tile" href="locations/onne.html">Onne</a>
     <a class="tile" href="locations/aba.html">Aba</a>
-    <a class="tile" href="locations/onitsha.html">Onitsha</a>
+    <a class="tile" href="locations/onitsha.html" style="opacity:.6;">Onitsha <small>unlinked — confirm</small></a>
   </div>
 
   <h2>For your developer</h2>
   <ul>
     <li>Each page is standalone HTML. The shared <strong>header, footer &amp; reviews</strong> are injected by <code>assets/site.js</code> (edit once, updates every page).</li>
-    <li>Real patient reviews live in <code>assets/reviews-data.js</code> — add/edit there and all pages update.</li>
+    <li>Real patient reviews live in <code>assets/reviews-data.js</code> — each review has a <code>url</code> field for its exact Google link, plus a shared <code>SAL_GOOGLE_REVIEWS_URL</code> fallback.</li>
     <li>All styling is in <code>assets/styles.css</code> (palette &amp; fonts taken from the live site).</li>
-    <li>To integrate: drop each page's <em>content</em> into the Angular app as <code>/services/&lt;slug&gt;</code> and <code>/locations/&lt;slug&gt;</code>, keeping the SEO tags in each <code>&lt;head&gt;</code>. Canonicals already point to the live domain.</li>
+    <li>Each clinic is a <strong>pillar page</strong> that lists its sub-services as on-page sections (great for long-tail SEO without extra pages). The 5 flagships are deep-dive pages linked from their parent clinic.</li>
+    <li>To integrate: drop each page's <em>content</em> into the Angular app as <code>/services/&lt;slug&gt;</code>, <code>/faq</code> and <code>/locations/&lt;slug&gt;</code>, keeping the SEO tags &amp; JSON-LD in each <code>&lt;head&gt;</code>. Canonicals already point to the live domain.</li>
     <li>Booking CTAs point to <code>/Appt</code>; standardise to <code>/appointment</code> when that route is fixed.</li>
   </ul>
 </div>
