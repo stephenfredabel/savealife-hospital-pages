@@ -27,7 +27,7 @@
           '<a href="../services/womens-health.html">Women\'s Health</a>' +
           '<a href="../services/orthopaedics-robotics.html">Bone, Joint &amp; Robotic Surgery</a>' +
           '<a href="../services/emergency-trauma.html">24/7 Emergency &amp; Trauma</a>' +
-          '<a class="viewall" href="../services/index.html">View all 16 services →</a>' +
+          '<a class="viewall" href="../services/index.html">View all services →</a>' +
         '</div></li>' +
       '<li><a href="' + SITE + '/gallery">Gallery</a></li>' +
       '<li><a href="' + SITE + '/tour">Take a Tour</a></li>' +
@@ -78,7 +78,7 @@
         svc('orthopaedics-robotics.html','Bone, Joint &amp; Robotic Surgery') +
         svc('urology.html','Urology &amp; Men\'s Health') +
         svc('childrens-health.html','Children\'s Health') +
-        svc('index.html','View all 16 →') +
+        svc('index.html','View all services →') +
       '</ul></div>' +
       '<div class="footer__col footer__col--locations"><h4>Our Locations</h4><div class="footer__loc">' +
         loc('port-harcourt.html','Port Harcourt (HQ)','#38-44 Uyo Street, Off Stadium Road, Rumuomasi, Rivers State') +
