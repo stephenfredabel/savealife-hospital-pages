@@ -26,17 +26,7 @@
 <body>
 <div class="wrap">
   <div class="top"><img src="assets/logo2.png" alt="SaveALife"><h1>SaveALife Pages — Preview Index</h1></div>
-  <p style="color:var(--muted);margin-top:8px;">27 SEO-optimized pages built to match savealifehospital.com — 16 clinic specialties + 5 flagship deep-dives, an FAQ page and 4 branch pages. Every clinic lists its sub-services (from the doctor's list) in patient-friendly language. Click any page to preview.</p>
-
-  <div class="note"><strong>To confirm before publishing:</strong>
-    <ul style="margin:8px 0 0;">
-      <li><strong>Onitsha branch?</strong> — Your FAQ lists 4 branches (Port Harcourt, Owerri, <strong>Onne</strong>, Aba) with no Onitsha. I've set the site to those 4. The old Onitsha page is kept but unlinked — tell me to keep or delete it.</li>
-      <li><strong>Branch phone lines</strong> — all branches currently show the main line (+234 810 000 0851). Send any branch-specific direct numbers.</li>
-      <li><strong>Contact numbers</strong> — now set to +234 810 000 0851 and +234 704 400 0138 (from your FAQ). Confirm these are the two to display.</li>
-      <li><strong>Google reviews</strong> — cards now link to Google. To point each to its exact comment, I need the review "Share" links (or free the browser so I can fetch them).</li>
-      <li><strong>Medical review</strong> — have a SaveALife doctor read each page before go-live.</li>
-    </ul>
-  </div>
+  <p style="color:var(--muted);margin-top:8px;">World-class care in Port Harcourt — 16 clinical specialties, patient reviews and branch information. Choose a page to explore.</p>
 
   <h2>Services — the hub</h2>
   <div class="grid">
@@ -73,24 +63,14 @@
     <a class="tile flag" href="services/ivf.html">IVF<small>under Fertility</small></a>
   </div>
 
-  <h2>Locations (4 branches)</h2>
+  <h2>Locations</h2>
   <div class="grid">
     <a class="tile" href="locations/port-harcourt.html">Port Harcourt (HQ)</a>
     <a class="tile" href="locations/owerri.html">Owerri</a>
     <a class="tile" href="locations/onne.html">Onne</a>
     <a class="tile" href="locations/aba.html">Aba</a>
-    <a class="tile" href="locations/onitsha.html" style="opacity:.6;">Onitsha <small>unlinked — confirm</small></a>
+    <a class="tile" href="locations/onitsha.html">Onitsha</a>
   </div>
-
-  <h2>For your developer</h2>
-  <ul>
-    <li>Each page is standalone HTML. The shared <strong>header, footer &amp; reviews</strong> are injected by <code>assets/site.js</code> (edit once, updates every page).</li>
-    <li>Real patient reviews live in <code>assets/reviews-data.js</code> — each review has a <code>url</code> field for its exact Google link, plus a shared <code>SAL_GOOGLE_REVIEWS_URL</code> fallback.</li>
-    <li>All styling is in <code>assets/styles.css</code> (palette &amp; fonts taken from the live site).</li>
-    <li>Each clinic is a <strong>pillar page</strong> that lists its sub-services as on-page sections (great for long-tail SEO without extra pages). The 5 flagships are deep-dive pages linked from their parent clinic.</li>
-    <li>To integrate: drop each page's <em>content</em> into the Angular app as <code>/services/&lt;slug&gt;</code>, <code>/faq</code> and <code>/locations/&lt;slug&gt;</code>, keeping the SEO tags &amp; JSON-LD in each <code>&lt;head&gt;</code>. Canonicals already point to the live domain.</li>
-    <li>Booking CTAs point to <code>/Appt</code>; standardise to <code>/appointment</code> when that route is fixed.</li>
-  </ul>
 </div>
 </body>
 </html>
